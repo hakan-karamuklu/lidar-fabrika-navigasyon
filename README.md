@@ -1,6 +1,5 @@
 # LiDAR Tabanlı Otonom Navigasyon — Fabrika Üretim Hattı
 
-> **Mobil Robotlar Ödevi** | Hakan KARAMUKLU | 22406601015 | 20 Mayıs 2026
 
 Bir fabrika üretim hattında **hammadde deposundan üretim çıkışına** malzeme taşıyan otonom robot simülasyonu.  
 Robot; LiDAR, IMU ve tekerlek enkoderi verilerini **Genişletilmiş Kalman Filtresi (EKF)** ile birleştirerek konum tahmin eder, **Yapay Potansiyel Alan (APF)** yöntemiyle 13 engelden kaçınarak hedefe ulaşır.
